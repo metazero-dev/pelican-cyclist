@@ -2,11 +2,9 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
-A free, game-ready **rigged and animated 3D pelican on a vintage coastal cruiser**—complete with brass aviator goggles, a striped coastal scarf, and a wicker front basket carrying hardcover books and a rolled copy of the *Pelican Post*.
+A free, game-ready **rigged and animated 3D pelican on a vintage coastal cruiser**, complete with brass aviator goggles, a striped coastal scarf, and a wicker front basket carrying hardcover books and a rolled copy of the *Pelican Post*.
 
-Released under **CC0 1.0 Universal (Public Domain)** so you can drop the `.glb` or `.blend` straight into any game, Three.js scene, shader benchmark, or creative project—personal or commercial, no strings attached.
-
-![Pelican Cyclist riding along the coast](docs/hero.jpg)
+Released under **CC0 1.0 Universal (Public Domain)** so you can drop the `.glb` or `.blend` straight into any game, Three.js scene, shader benchmark, or creative project, personal or commercial, with no strings attached.
 
 ---
 
@@ -23,7 +21,7 @@ Both files are **100% self-contained** (textures packed, all 4 looping animation
 | File | Size | Description |
 | :--- | :---: | :--- |
 | [`pelican-cyclist.glb`](pelican-cyclist.glb) | ~1.3 MB | Game-ready glTF 2.0 binary (Y-up, `+Z` forward, flush on `Y = 0`) with 4 baked animations and embedded textures. Ready for Three.js, Godot, Unity, Unreal, Babylon.js, and web viewers. |
-| [`pelican-cyclist.blend`](pelican-cyclist.blend) | ~860 KB | Source Blender file (Blender 5.2) with packed textures, 17 clean pivots, and 4 NLA tracks (`Ride` active on playback). |
+| [`pelican-cyclist.blend`](pelican-cyclist.blend) | ~840 KB | Source Blender file (Blender 5.2) with packed textures, 17 clean pivots, and 4 NLA tracks (`Ride` active on playback). |
 
 ---
 
@@ -49,8 +47,8 @@ All 4 clips are baked at **30 FPS**, drive all **17 pivots** cleanly (safe to sw
 
 | Property | Value |
 | :--- | :--- |
-| **Triangles** | `39,928` |
-| **Vertices** | `25,368` |
+| **Triangles** | `39,076` |
+| **Vertices** | `24,813` |
 | **Rig** | `17` named hierarchical pivots (pure `(1, 1, 1)` scale) |
 | **Materials** | `34` PBR materials (British Racing Green frame, gumwall tires, weathered brass, chestnut leather, rattan wicker, plumage with vertex colors) |
 | **Textures** | `1` embedded PNG (`pelican_post` newspaper texture, packed in both `.glb` and `.blend`) |
@@ -86,7 +84,7 @@ pelican_bike
 ## Quick Start
 
 ### Blender
-1. Open `pelican-cyclist.blend` (textures are already packed—nothing external required).
+1. Open `pelican-cyclist.blend` (textures are already packed, nothing external required).
 2. Press **Spacebar** to preview the `Ride` loop.
 3. Open the **Nonlinear Animation (NLA)** editor to unmute/switch between `Ride`, `Idle`, `Glide`, and `Honk`.
 
@@ -115,4 +113,4 @@ loader.load('pelican-cyclist.glb', (gltf) => {
 ## License
 
 Dedicated to the public domain under **[CC0 1.0 Universal](LICENSE)**.
-Use it freely for anything—personal, commercial, games, benchmarks, or remixes. Attribution isn't required, though a shoutout is always appreciated!
+Use it freely for anything: personal, commercial, games, benchmarks, or remixes. Attribution isn't required, though a shoutout is always appreciated!
